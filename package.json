@@ -1,0 +1,37 @@
+{
+  "name": "markdown-copy-tex",
+  "displayName": "Markdown Copy TeX",
+  "description": "Copies LaTeX source ($...$, $$...$$) instead of garbled rendered math when copying from VS Code's Markdown preview",
+  "version": "1.0.0",
+  "publisher": "fruiti",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": ["Other"],
+  "keywords": [
+    "markdown",
+    "math",
+    "latex",
+    "katex",
+    "copy",
+    "clipboard",
+    "preview"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/frtichan/vscode-markdown-copy-tex"
+  },
+  "bugs": {
+    "url": "https://github.com/frtichan/vscode-markdown-copy-tex/issues"
+  },
+  "homepage": "https://github.com/frtichan/vscode-markdown-copy-tex#readme",
+  "activationEvents": ["onLanguage:markdown"],
+  "contributes": {
+    "markdown.previewScripts": [
+      "./preview.js"
+    ]
+  },
+  "main": "./extension.js"
+}
